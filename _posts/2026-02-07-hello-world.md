@@ -7,7 +7,7 @@ tags: [Profile]
 
 ## 👤 About Harsh Srivastava
 
-**IoT/OT Penetration Tester** | Embedded Security | Hardware Security | Firmware Analysis
+**IoT and Hardware Security Researcher** | Embedded Security | Hardware Security | Firmware Analysis
 
 📧 harsh01200@gmail.com &nbsp;|&nbsp; 🔗 [LinkedIn](https://www.linkedin.com/in/harsh01200/) &nbsp;|&nbsp; 🌐 harshsecurity.com
 
@@ -15,7 +15,7 @@ tags: [Profile]
 
 ### 🧭 Professional Summary
 
-I'm an IoT/OT Penetration Tester with hands-on experience in embedded device security, industrial control systems, firmware analysis, and hardware penetration testing. I specialize in assessing industrial and IoT communication protocols, firmware extraction, UART/JTAG analysis, protocol fuzzing, packet manipulation, replay testing, and industrial network traffic analysis — with additional experience in embedded device assessment, firmware upgrade validation, and hardware interface analysis within OT environments.
+I'm an IoT/Hardware Security Researcher with hands-on experience in embedded device security, industrial control systems, firmware analysis, and hardware penetration testing. I specialize in assessing industrial and IoT communication protocols, firmware extraction, UART/JTAG analysis, protocol fuzzing, packet manipulation, replay testing, and industrial network traffic analysis — with additional experience in embedded device assessment, firmware upgrade validation, and hardware interface analysis within OT environments.
 
 ---
 

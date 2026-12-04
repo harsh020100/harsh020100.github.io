@@ -16,7 +16,7 @@ order: 1
 
 ## 🧭 Who Am I
 
-I am a passionate **Cyber Security Engineer** with a strong focus on identifying and exploiting real-world vulnerabilities across **IoT devices, Operational Technology (OT), and Web and Mobile Applications**.
+I am a passionate **IoT and Hardware Security Researcher** with a strong focus on identifying and exploiting real-world vulnerabilities across **Embedded and IoT devices, Operational Technology (OT), and Web and Mobile Applications**.
 
 My work revolves around understanding attacker mindsets, analyzing complex systems, and performing deep security assessments on connected devices and industrial environments.
 
@@ -28,7 +28,7 @@ I actively document my hands-on research, lab experiments, and exploitation meth
 
 ### 🏢 Tata Consultancy Services (TCS)
 
-**Role:** Cyber Security Engineer / Pentester
+**Role:** Cyber Security Engineer / IoT and Hardware Security Researcher
 **Duration:** 2024 — Present
 
 At TCS, I work on security assessments and penetration testing activities, focusing on identifying vulnerabilities, validating risks, and strengthening organizational security posture through practical offensive testing methodologies.
@@ -63,8 +63,8 @@ My academic journey built the foundation for my work in:
 ## 🔬 Research Domains
 
 🟢 IoT Device Security <br>
-🟢 Operational Technology (ICS/SCADA) Security<br>
 🟢 Hardware Pentesting (UART • JTAG • SPI • Flash)<br>
+🟢 Operational Technology (ICS/SCADA) Security<br>
 🟢 Firmware Extraction & Reverse Engineering<br>
 🟢 Industrial Protocol Analysis<br>
 🟢 Web Application Security Testing<br>
