@@ -28,7 +28,7 @@ I actively document my hands-on research, lab experiments, and exploitation meth
 
 ### 🏢 Tata Consultancy Services (TCS)
 
-**Role:** Cyber Security Engineer / IoT and Hardware Security Researcher<br>
+**Role:** IoT and Hardware Security Researcher<br>
 **Duration:** 2024 — Present<br>
 
 At TCS, I work on security assessments and penetration testing activities, focusing on identifying vulnerabilities, validating risks, and strengthening organizational security posture through practical offensive testing methodologies.
@@ -47,8 +47,8 @@ My work includes:
 
 ### 🎓 Bachelor of Technology (B.Tech)
 
-**Institute:** Institute of Engineering & Management (IEM)
-**Stream:** Computer Science & Engineering
+**Institute:** Institute of Engineering & Management (IEM)<br>
+**Stream:** Computer Science & Engineering<br>
 **Specialization:** IoT, Cyber Security & Blockchain Technology (IOTCSBT)
 
 My academic journey built the foundation for my work in:
