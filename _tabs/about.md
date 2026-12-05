@@ -7,7 +7,7 @@ order: 1
  
 ## Hi, I'm Harsh Srivastava 👋
  
-**IoT & Hardware Security Researcher | OT Penetration Tester | Kolkata, India**
+**IoT & Hardware Security Researcher · OT Penetration Tester · Kolkata, India**
  
 I take devices apart to find out how they can be broken, so they can be built better. My work sits where hardware, firmware and industrial networks meet: embedded systems, HMIs, gateways and IoT products used in industrial automation and energy management.
  
